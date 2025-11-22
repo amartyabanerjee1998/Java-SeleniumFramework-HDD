@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Automation Framework]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="utils.SuiteListners"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="tests.SampleTest">
+        <methods>
+          <include name="getReport"/>
+          <include name="afterTest"/>
+          <include name="verifyLoginPage"/>
+          <include name="reportManager"/>
+          <include name="invokeBrowser"/>
+        </methods>
+      </class> <!-- tests.SampleTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Automation Framework] -->
